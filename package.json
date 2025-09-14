@@ -1,0 +1,17 @@
+{
+  "name": "@skmursalin/resume",
+  "version": "1.0.2",
+  "description": "My Resume CLI",
+  "bin": {
+    "resume": "./bin/index.js"
+  },
+  "type": "module",
+  "keywords": [
+    "resume",
+    "cli"
+  ],
+  "author": "Sk Mursalin",
+  "dependencies": {
+    "chalk": "^5.6.2"
+  }
+}
